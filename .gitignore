@@ -1,0 +1,18 @@
+# Dependencies & build output
+node_modules
+dist
+.vercel
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
+
+# Local env files
+.env
+.env.*
+
+# Reference study document & raw design assets (not needed for site build)
+LAT-1.docx.md
+526e2812-1077-4375-8d91-832ef41ff3bf.jpg
+Bioshell Plate_ Eco on Every Plate (1).png
