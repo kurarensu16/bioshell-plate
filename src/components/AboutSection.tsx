@@ -20,20 +20,19 @@ export const AboutSection: React.FC = () => {
               <h2 className="font-display text-[clamp(2rem,4vw,2.75rem)] font-semibold leading-[1.12] tracking-[-0.015em] text-olive">
                 What is
                 <br />
-                Bioshell Plate?
+                Bioshell Pot?
               </h2>
             </MaskedReveal>
             <EditorialFade delay={0.12} className="space-y-4">
               <p className="text-[15px] sm:text-[15.5px] xl:text-base leading-[1.8] text-olive-muted">
-                BioShell Plate is an eco-friendly tableware innovation crafted from recycled
-                eggshells, created to answer growing plastic waste while keeping everyday dining
-                practical.
+                BioShell Pot is an eco-friendly decorative product crafted from recycled eggshells,
+                created to address growing plastic and organic waste while elevating everyday
+                spaces.
               </p>
               <p className="text-[14.5px] sm:text-[15px] leading-[1.8] text-olive-muted/90">
-                Positioned thoughtfully between single-use disposables and permanent ceramic or
-                glassware, it is built for multiple light-to-moderate uses at home, in local food
-                stalls, cafés, catering services, and small gatherings—before breaking down
-                naturally after disposal.
+                Positioned thoughtfully between synthetic plastic planters and energy-intensive
+                ceramic ware, it is designed for homes, study desks, cafés, offices, and
+                eco-conscious gifting—before breaking down naturally after disposal.
               </p>
             </EditorialFade>
           </div>
@@ -62,9 +61,9 @@ export const AboutSection: React.FC = () => {
               for a big impact.
             </p>
             <p className="max-w-md text-sm sm:text-[14.5px] leading-[1.78] text-olive-muted">
-              By turning discarded kitchen shells into durable, natural plates, BioShell Plate
-              replaces single-use convenience with circular everyday utility across Mandaluyong City
-              and beyond.
+              By turning discarded kitchen shells into durable, natural decorative pots, BioShell
+              Pot replaces synthetic decor with circular everyday beauty across Mandaluyong City and
+              beyond.
             </p>
           </EditorialFade>
         </div>

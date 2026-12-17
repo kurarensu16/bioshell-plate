@@ -12,13 +12,13 @@ const PILLARS = [
   {
     title: 'Reduces Plastic Waste',
     description:
-      'Replaces single-use plastic and styrofoam tableware across everyday meals and events.',
+      'Replaces conventional plastic and synthetic resin pots across homes, desks, and offices.',
     Icon: RecycleLineIcon,
   },
   {
     title: 'Eco-Friendly Material',
     description:
-      'Non-toxic, food-safe plates crafted from upcycled eggshells and plant-derived binders.',
+      'Non-toxic, natural decorative pots crafted from upcycled eggshells and plant-derived binders.',
     Icon: LeafLineIcon,
   },
   {
@@ -85,14 +85,14 @@ export const BenefitsSection: React.FC = () => {
               </p>
               <MaskedReveal>
                 <h3 className="font-display text-2xl sm:text-[2rem] font-semibold text-olive">
-                  How BioShell Plate Compares
+                  How BioShell Pot Compares
                 </h3>
               </MaskedReveal>
             </div>
             <EditorialFade delay={0.1}>
               <p className="max-w-md text-sm leading-relaxed text-olive-muted">
-                Bridging the gap between disposable single-use plates and permanent kitchenware by
-                combining multi-use practicality with natural biodegradability.
+                Bridging the gap between synthetic plastic planters and energy-intensive ceramic
+                pots by combining aesthetic durability with natural biodegradability.
               </p>
             </EditorialFade>
           </div>
@@ -149,7 +149,7 @@ export const BenefitsSection: React.FC = () => {
             <table className="w-full border-collapse text-left">
               <thead>
                 <tr className="border-t border-b border-olive/30 text-[11px] uppercase tracking-editorial text-sage">
-                  <th className="py-3.5 pr-4 font-medium">Tableware Option</th>
+                  <th className="py-3.5 pr-4 font-medium">Decorative Pot Option</th>
                   <th className="py-3.5 px-4 font-medium">Primary Material</th>
                   <th className="py-3.5 px-4 font-medium">Usability</th>
                   <th className="py-3.5 px-4 font-medium">End of Life</th>

@@ -39,8 +39,8 @@ export const ProcessSection: React.FC = () => {
           </div>
           <EditorialFade delay={0.12} className="lg:col-span-5">
             <p className="text-[15px] xl:text-base leading-[1.8] text-olive-muted">
-              Every BioShell Plate follows a clean, thoughtful process—turning everyday eggshell
-              waste into safe, sturdy tableware through gentle natural crafting.
+              Every BioShell Pot follows a clean, thoughtful process—turning everyday eggshell waste
+              into sturdy, aesthetic decorative pots through gentle natural crafting.
             </p>
           </EditorialFade>
         </div>
@@ -188,8 +188,8 @@ export const ProcessSection: React.FC = () => {
                           Gentle Care
                         </p>
                         <p className="mt-1 text-olive">
-                          Wash gently by hand with mild soap and air-dry completely between uses to
-                          keep your plate in great condition.
+                          Wipe gently with a dry or slightly damp soft cloth to remove dust and keep
+                          your decorative pot looking fresh.
                         </p>
                       </div>
                       <div className="border-b border-rule/80 pb-3.5">
@@ -197,9 +197,9 @@ export const ProcessSection: React.FC = () => {
                           Good to Know
                         </p>
                         <p className="mt-1 text-olive">
-                          Not suited for microwave use. When a plate reaches the end of its life, it
-                          breaks down naturally or can be returned through our Trade-and-Save
-                          initiative.
+                          Best suited for indoor display; avoid prolonged soaking or heavy outdoor
+                          rain. When a pot reaches the end of its life, it breaks down naturally or
+                          can be returned through our Trade-and-Save initiative.
                         </p>
                       </div>
                       <div>
@@ -208,8 +208,7 @@ export const ProcessSection: React.FC = () => {
                         </p>
                         <p className="mt-1 text-olive">
                           Packed in recyclable brown paperboard boxes with a fitted paperboard
-                          holder and brown paper carrier bag—staying plastic-free from plate to
-                          pack.
+                          holder and brown paper carrier bag—staying plastic-free from pot to pack.
                         </p>
                       </div>
                     </motion.div>

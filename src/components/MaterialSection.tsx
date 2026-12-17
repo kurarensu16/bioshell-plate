@@ -41,8 +41,8 @@ export const MaterialSection: React.FC = () => {
               <EditorialFade delay={0.1}>
                 <p className="max-w-lg text-[15px] sm:text-[15.5px] xl:text-base leading-[1.78] text-olive-muted">
                   A unique blend of recycled eggshells and natural binders—crafted to create a
-                  durable, functional, and biodegradable plate. Select each ingredient to learn why
-                  it’s used.
+                  durable, aesthetic, and biodegradable decorative pot. Select each ingredient to
+                  learn why it’s used.
                 </p>
               </EditorialFade>
             </div>

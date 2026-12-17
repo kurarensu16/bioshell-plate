@@ -23,10 +23,10 @@ export const STUDY_METRICS = [
     source: 'Pulse Asia / Argosino, 2023',
   },
   {
-    value: 'Multi-Use',
+    value: 'Decorative',
     unit: '& biodegradable',
-    label: 'Crafted to be reused across everyday meals before breaking down naturally after disposal.',
-    source: 'BioShell Plate Design',
+    label: 'Crafted as durable, aesthetic home and desk pots that break down naturally after disposal.',
+    source: 'BioShell Pot Design',
   },
 ] as const;
 
@@ -45,27 +45,27 @@ export const MATERIALS: MaterialItem[] = [
     number: '01',
     name: 'Upcycled Eggshells',
     role: 'Natural Structural Base',
-    summary: 'Gives each plate its sturdy body and warm, organic speckled finish.',
+    summary: 'Gives each pot its sturdy body and warm, organic speckled finish.',
     detail:
-      'Collected from local kitchens, bakeries, and food establishments, discarded eggshells provide natural mineral strength while turning everyday organic waste into something useful.',
+      'Collected from local kitchens, bakeries, and food establishments, discarded eggshells provide natural mineral strength while turning everyday organic waste into decorative value.',
   },
   {
     id: 'agar',
     number: '02',
     name: 'Agar Powder',
     role: 'Seaweed-Derived Binder',
-    summary: 'Holds the powdered shells together into a smooth, solid plate.',
+    summary: 'Holds the powdered shells together into a smooth, sculpted pot.',
     detail:
-      'Sourced naturally from seaweed, agar acts as a gentle, food-safe binder that gives every plate its clean silhouette while staying completely biodegradable.',
+      'Sourced naturally from seaweed, agar acts as a gentle, non-toxic binder that gives every pot its clean silhouette while staying completely biodegradable.',
   },
   {
     id: 'glycerin',
     number: '03',
     name: 'Plant Glycerin',
     role: 'Natural Flexibility',
-    summary: 'Keeps the hardened plate balanced so it resists cracking.',
+    summary: 'Keeps the hardened pot balanced so it resists cracking.',
     detail:
-      'A clear, plant-derived ingredient that softens the rigidity of eggshells, improving everyday durability and smooth handling.',
+      'A clear, plant-derived ingredient that softens the rigidity of eggshells, improving everyday durability and smooth handling for indoor display.',
   },
   {
     id: 'clove',
@@ -74,7 +74,7 @@ export const MATERIALS: MaterialItem[] = [
     role: 'Botanical Freshness',
     summary: 'Eliminates eggshell odor and supports natural hygiene.',
     detail:
-      'A light touch of natural clove oil keeps every finished plate fresh, clean, and pleasant for food use without synthetic fragrances.',
+      'A light touch of natural clove oil keeps every finished pot fresh, clean, and pleasant for indoor spaces without synthetic fragrances.',
   },
   {
     id: 'water',
@@ -83,7 +83,7 @@ export const MATERIALS: MaterialItem[] = [
     role: 'Natural Blending Base',
     summary: 'Brings every ingredient together before curing cleanly under the sun.',
     detail:
-      'Allows the natural mixture to blend evenly so each plate forms with a consistent, smooth surface.',
+      'Allows the natural mixture to blend evenly so each pot forms with a consistent, smooth surface.',
   },
 ];
 
@@ -109,23 +109,23 @@ export const PROCESS_STAGES: ProcessStage[] = [
     title: 'Drying & Fine Grinding',
     label: 'Refining',
     summary:
-      'Cleaned shells are fully dried and ground into a soft, fine powder so the finished plate feels smooth and even to the touch.',
+      'Cleaned shells are fully dried and ground into a soft, fine powder so the finished pot feels smooth and even to the touch.',
     highlight: 'Smooth, natural mineral base',
   },
   {
     step: '03',
     title: 'Heat Sanitization',
-    label: 'Food Safety',
+    label: 'Hygiene & Purity',
     summary:
-      'The eggshell powder undergoes careful heat sanitization and is handled in clean, covered containers to ensure hygiene for everyday food contact.',
-    highlight: 'Clean & food-safe preparation',
+      'The eggshell powder undergoes careful heat sanitization and is handled in clean, covered containers to ensure a fresh, odor-free finish for indoor spaces.',
+    highlight: 'Clean & odor-free preparation',
   },
   {
     step: '04',
     title: 'Natural Blending',
     label: 'Binding',
     summary:
-      'Sanitized eggshell powder is gently warmed and blended with plant-based binders and a touch of clove oil until it forms a smooth, natural paste.',
+      'Sanitized eggshell powder is gently warmed and blended with plant-based binders and a touch of clove oil until it forms a smooth, moldable paste.',
     highlight: 'Zero plastics or synthetic resins',
   },
   {
@@ -133,7 +133,7 @@ export const PROCESS_STAGES: ProcessStage[] = [
     title: 'Shaping & Sun-Drying',
     label: 'Forming',
     summary:
-      'The mixture is pressed evenly into round plate molds and cured under natural sunlight until firm, lightweight, and ready for use.',
+      'The mixture is pressed evenly into sculpted pot molds and cured under natural sunlight until firm, lightweight, and ready for display.',
     highlight: 'Naturally solar-cured',
   },
   {
@@ -141,7 +141,7 @@ export const PROCESS_STAGES: ProcessStage[] = [
     title: 'Quality Check & Eco-Packing',
     label: 'Finishing',
     summary:
-      'Every finished plate is checked for smoothness and strength before being packed into recyclable kraft paperboard boxes.',
+      'Every finished pot is checked for smoothness and strength before being packed into recyclable kraft paperboard boxes.',
     highlight: 'Hand-checked · Plastic-free pack',
   },
 ];
@@ -149,59 +149,59 @@ export const PROCESS_STAGES: ProcessStage[] = [
 export const EVERYDAY_HIGHLIGHTS = [
   {
     label: 'Made For',
-    value: 'Daily light-to-moderate meals at home, cafés, food stalls, catering, and small gatherings.',
+    value: 'Home interiors, study desks, cafés, offices, eco-conscious gifting, and small tabletop accents.',
   },
   {
-    label: 'Serving Style',
-    value: 'Ideal for dry and semi-moist dishes, with a gentle raised edge for easy serving.',
+    label: 'Design & Form',
+    value: 'Compact, sculpted silhouette ideal for small indoor plants, succulents, dried botanicals, or desk styling.',
   },
   {
     label: 'Surface Feel',
     value: 'Warm off-white matte finish with subtle organic eggshell speckles.',
   },
   {
-    label: 'Multi-Use Design',
-    value: 'Built to be washed and reused across multiple meals instead of thrown away after one use.',
+    label: 'Circular Lifecycle',
+    value: 'Built for lasting indoor display while remaining naturally biodegradable once it reaches the end of its life.',
   },
 ] as const;
 
 export const COMPARISON_ROWS = [
   {
-    option: 'BioShell Plate',
+    option: 'BioShell Pot',
     material: 'Upcycled Eggshells & Plant Binders',
-    reusability: 'Reusable for Multiple Meals',
+    reusability: 'Long-Lasting Indoor Decor',
     endOfLife: 'Naturally Biodegradable',
-    wasteImpact: 'Gives discarded kitchen waste a second life',
+    wasteImpact: 'Gives discarded kitchen waste a second decorative life',
     isFeatured: true,
   },
   {
-    option: 'Generic Plastic Plates',
+    option: 'Generic Plastic Pots',
     material: 'Conventional Plastic',
-    reusability: 'Long-Term Reusable',
+    reusability: 'Durable but Synthetic',
     endOfLife: 'Non-biodegradable',
     wasteImpact: 'Contributes to lasting plastic pollution',
     isFeatured: false,
   },
   {
-    option: 'Bagasse & Paper Plates',
-    material: 'Sugarcane Pulp or Paper',
-    reusability: 'Single-Use Only',
-    endOfLife: 'Disposable / Compostable',
-    wasteImpact: 'Discarded immediately after a single meal',
+    option: 'Synthetic Resin Decor Pots',
+    material: 'Petroleum-Based Resin',
+    reusability: 'Permanent Decor',
+    endOfLife: 'Non-biodegradable',
+    wasteImpact: 'Energy-intensive and relies on virgin synthetics',
     isFeatured: false,
   },
   {
-    option: 'Permanent Bamboo Ware',
-    material: 'Harvested Bamboo or Wood',
-    reusability: 'Permanent Kitchenware',
-    endOfLife: 'Slow Natural Breakdown',
-    wasteImpact: 'Less practical for casual or event serving',
+    option: 'Traditional Ceramic / Clay Pots',
+    material: 'Kiln-Fired Clay or Ceramic',
+    reusability: 'Heavy & Permanent',
+    endOfLife: 'Inert / Non-compostable',
+    wasteImpact: 'High kiln-firing energy footprint and fragile to ship',
     isFeatured: false,
   },
 ] as const;
 
 export const STUDY_INFO = {
-  title: 'BIOSHELL PLATE: A Feasibility Study on Waste-to-Product Innovation Using Eggshells',
+  title: 'BioShell Pot: A Feasibility Study on the Utilization of Eggshell Waste for Decorative Product',
   institution: 'Rizal Technological University',
   college: 'College of Business, Entrepreneurship and Accountancy',
   campus: 'Boni Avenue, Mandaluyong City',

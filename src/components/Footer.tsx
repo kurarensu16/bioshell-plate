@@ -9,10 +9,10 @@ export const Footer: React.FC = () => {
         <div className="grid grid-cols-1 md:grid-cols-12 items-center gap-8 md:gap-0">
           {/* Left: Footer Brand Logo */}
           <div className="md:col-span-4 flex justify-center md:justify-start md:pr-8">
-            <a href="#home" aria-label="Back to top — BioShell Plate">
+            <a href="#home" aria-label="Back to top — BioShell Pot">
               <img
                 src="/images/logo-footer.png"
-                alt="BioShell Plate — Eco on Every Plate"
+                alt="BioShell Pot — Eco in Every Pot"
                 className="h-20 sm:h-24 w-auto object-contain transition-opacity duration-300 hover:opacity-90"
               />
             </a>
@@ -35,7 +35,7 @@ export const Footer: React.FC = () => {
               href={FACEBOOK_URL}
               target="_blank"
               rel="noopener noreferrer"
-              aria-label="BioShell Plate on Facebook"
+              aria-label="BioShell Pot on Facebook"
               className="group inline-flex h-11 w-11 items-center justify-center rounded-full bg-cream-light text-olive transition-transform duration-300 hover:scale-105"
             >
               <FacebookGlyph className="h-5 w-5" />

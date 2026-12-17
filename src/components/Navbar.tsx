@@ -67,11 +67,11 @@ export const Navbar: React.FC = () => {
             href="#home"
             onClick={() => setMobileOpen(false)}
             className="group flex shrink-0 items-center focus:outline-none"
-            aria-label="BioShell Plate Home"
+            aria-label="BioShell Pot Home"
           >
             <img
               src="/images/logo-transparent.png"
-              alt="BioShell Plate — Eco on Every Plate"
+              alt="BioShell Pot — Eco in Every Pot"
               className="h-11 sm:h-14 w-auto object-contain transition-transform duration-500 ease-out group-hover:scale-[1.03]"
             />
           </a>

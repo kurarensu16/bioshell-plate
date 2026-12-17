@@ -72,12 +72,12 @@ export const MissionSection: React.FC = () => {
             </MaskedReveal>
             <EditorialFade delay={0.1}>
               <p className="font-serif italic text-[1.45rem] sm:text-2xl lg:text-[1.85rem] leading-[1.42] text-olive">
-                “To transform organic waste into sustainable solutions, one plate at a time.”
+                “To transform organic waste into sustainable solutions, one pot at a time.”
               </p>
             </EditorialFade>
             <EditorialFade delay={0.18}>
               <p className="text-[14.5px] sm:text-[15.5px] leading-[1.8] text-olive-muted">
-                BioShell Plate is committed to crafting functional, food-safe tableware from
+                BioShell Pot is committed to crafting functional, aesthetic decorative pots from
                 upcycled eggshell waste through environmentally responsible production—upholding
                 transparency, ethical partnerships, and practical accessibility for everyday
                 communities.
